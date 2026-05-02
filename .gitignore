@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+temp.cpp
+
+# Compiler build artifacts
+*.exe
+*.o
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+# Tools
+tools/
+win_flex_bison/
+
+# OS generated files
+.DS_Store
+Thumbs.db
